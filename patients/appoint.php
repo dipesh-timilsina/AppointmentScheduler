@@ -124,7 +124,7 @@ $conn->close();
     </div>
 
     <div class="bg-white p-10 rounded-2xl shadow-xl w-full max-w-lg mt-20">
-        <div class="stagezero-credit"><img src="../assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
+        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
 
         <h2 class="text-3xl font-extrabold text-blue-600 mb-6 text-center">Book Your Appointment</h2>
 

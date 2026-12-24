@@ -195,7 +195,7 @@ $conn->close();
 
     <!-- Sidebar -->
     <aside class="sidebar w-64 shrink-0 text-white shadow-xl p-6">
-        <div class="stagezero-credit"><img src="../assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
+        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
 
 
         <div class="text-center mb-9">

@@ -449,7 +449,7 @@ if ($selected_doctor) {
 
         </div>
 
-        <div class="stagezero-credit"><img src="../assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
+        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
         <!-- Footer -->
         <div class="text-center text-xs text-slate-400 mt-6">
             &copy; <?= date('Y') ?> MyAppointment. All rights reserved.

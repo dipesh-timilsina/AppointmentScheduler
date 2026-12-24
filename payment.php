@@ -52,7 +52,7 @@ $paymentData['signature'] = generateSignature([
     <link rel="stylesheet" href="assets/myappointment-responsive.css">
 </head>
 <body>
-    <main class="redirect-card"><div class="stagezero-credit"><img src="assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div><div class="spinner" aria-hidden="true"></div><h1 style="font-size:20px;font-weight:800">Redirecting to eSewa</h1><p style="color:#64748b;font-size:14px">Please wait while we securely redirect you to the payment gateway.</p><noscript><p>Please enable JavaScript to continue with payment.</p></noscript></main>
+    <main class="redirect-card"><?php require __DIR__ . '/assets/stagezero-brand.php'; ?><div class="spinner" aria-hidden="true"></div><h1 style="font-size:20px;font-weight:800">Redirecting to eSewa</h1><p style="color:#64748b;font-size:14px">Please wait while we securely redirect you to the payment gateway.</p><noscript><p>Please enable JavaScript to continue with payment.</p></noscript></main>
     <form id="esewaForm" action="https://rc-epay.esewa.com.np/api/epay/main/v2/form" method="POST">
         <input type="hidden" name="amount" value="<?= $paymentData['amount'] ?>">
         <input type="hidden" name="tax_amount" value="<?= $paymentData['tax_amount'] ?>">

@@ -133,7 +133,7 @@ $conn->close();
 </header>
 <main class="page-wrap">
     <section class="auth-card">
-        <div class="stagezero-credit"><img src="../assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
+        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
 
         <div class="mb-7 text-center">
             <div class="mx-auto mb-5 grid h-16 w-16 place-items-center rounded-2xl bg-blue-50 text-2xl text-blue-600"><i class="fa-solid fa-key"></i></div>

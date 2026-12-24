@@ -293,8 +293,8 @@ canvas { max-width: 100%; }
 }
 .stagezero-credit__text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .stagezero-credit__text small { color: #64748b; font-size: 11px; font-weight: 500; }
-.stagezero-credit__text strong { color: #10234b; font-size: 13px; font-weight: 700; overflow-wrap: normal; }
-.stagezero-credit--hero { margin: 24px 0 0; }
+.stagezero-credit__text strong { color: #10234b; font-size: 13px; font-weight: 700; overflow-wrap: anywhere; }
+section.hero-bg .stagezero-credit { margin: 24px 0 0; }
 aside .stagezero-credit { width: 100%; max-width: 220px; padding: 4px 8px; margin: 0 auto 20px; }
 aside .stagezero-credit img { width: 76px; flex-basis: 76px; }
 aside .stagezero-credit__text strong { font-size: 12px; }

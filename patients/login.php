@@ -243,7 +243,7 @@ $conn->close();
             </div>
 
             <div class="login-card rounded-2xl p-9 w-full">
-            <div class="stagezero-credit"><img src="../assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
+            <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
 
 
                 <h2 class="text-2xl font-bold text-gray-800 text-center mb-2">

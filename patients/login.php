@@ -243,8 +243,6 @@ $conn->close();
             </div>
 
             <div class="login-card rounded-2xl p-9 w-full">
-            <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
-
 
                 <h2 class="text-2xl font-bold text-gray-800 text-center mb-2">
                     Patient Login

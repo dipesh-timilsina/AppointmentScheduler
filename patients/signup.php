@@ -120,8 +120,6 @@ $conn->close();
 
     <main class="page-wrap">
         <section class="signup-card">
-        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
-
             <div class="mb-7 text-center">
                 <div class="mx-auto mb-4 grid h-14 w-14 place-items-center rounded-2xl bg-blue-50 text-2xl text-blue-600">
                     <i class="fa-solid fa-user-plus"></i>

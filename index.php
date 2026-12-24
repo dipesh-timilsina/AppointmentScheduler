@@ -104,7 +104,6 @@ $currentYear = date("Y");
                             Create Account
                         </a>
                     </div>
-                    <?php require __DIR__ . '/assets/stagezero-brand.php'; ?>
                     <div class="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-slate-600">
                         <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-blue-600"></i> Easy booking</span>
                         <span class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-blue-600"></i> Convenient scheduling</span>

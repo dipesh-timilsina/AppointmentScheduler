@@ -219,8 +219,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <main class="login-background min-h-screen flex justify-center items-center px-5 pt-24 pb-10">
 
         <div class="login-card bg-white rounded-2xl p-7 sm:p-10 w-full max-w-md border border-gray-100">
-            <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
-
 
             <!-- Admin Icon -->
             <div class="flex justify-center mb-5">

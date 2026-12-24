@@ -124,8 +124,6 @@ $conn->close();
     </div>
 
     <div class="bg-white p-10 rounded-2xl shadow-xl w-full max-w-lg mt-20">
-        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
-
         <h2 class="text-3xl font-extrabold text-blue-600 mb-6 text-center">Book Your Appointment</h2>
 
         <form id="appointmentForm" action="book_appointments.php" method="post" class="space-y-5" novalidate>

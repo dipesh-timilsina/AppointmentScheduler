@@ -122,8 +122,6 @@ $conn->close();
 </header>
 <main class="page-wrap">
     <section class="auth-card">
-        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
-
         <div class="mb-7 text-center">
             <div class="mx-auto mb-5 grid h-16 w-16 place-items-center rounded-2xl bg-blue-50 text-2xl text-blue-600"><i class="fa-solid fa-lock"></i></div>
             <p class="mb-2 text-sm font-bold uppercase tracking-wider text-blue-600">Account security</p>

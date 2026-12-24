@@ -29,7 +29,6 @@ $displayMessage = $failureMessage !== '' ? htmlspecialchars($failureMessage, ENT
 </head>
 <body>
     <main class="result-card">
-        <?php require __DIR__ . '/assets/stagezero-brand.php'; ?>
         <div class="result-icon"><i class="fa-solid fa-circle-xmark"></i></div>
         <p class="text-sm font-bold uppercase tracking-wider text-red-600">Payment unsuccessful</p>
         <h1 style="font-size:clamp(1.6rem,5vw,2rem);font-weight:800;margin:8px 0 0;">Payment failed</h1>

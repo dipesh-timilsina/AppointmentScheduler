@@ -176,8 +176,6 @@ if ($page === 'appointments' && $view_appointment_id) {
 
     <!-- Sidebar -->
     <aside class="sidebar w-64 shrink-0 text-white p-6 shadow-xl">
-        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
-
 
         <div class="text-center mb-9">
             <div class="avatar-circle">

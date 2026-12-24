@@ -267,8 +267,6 @@ $admin_name_display = "Admin";
 <body class="min-h-screen flex">
 
     <aside class="sidebar p-6">
-        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
-
 
         <div class="sidebar-profile text-center mb-8">
             <div class="avatar-circle">

@@ -372,8 +372,6 @@ $admin_name_display = "Admin";
 
     <!-- Sidebar -->
     <aside class="w-64 shrink-0 text-white shadow-xl p-6">
-        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
-
 
         <div class="text-center mb-9">
 

@@ -79,7 +79,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     </nav>
 
     <div class="bg-white p-10 rounded-2xl shadow-xl w-full max-w-md mt-16">
-        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
         <h2 class="text-3xl font-extrabold text-blue-600 mb-6 text-center">Reset Password</h2>
         <form method="POST" class="space-y-5">
             <input type="password" name="new_password" placeholder="New Password" required

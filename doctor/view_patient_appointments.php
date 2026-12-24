@@ -449,7 +449,6 @@ if ($selected_doctor) {
 
         </div>
 
-        <?php require __DIR__ . '/../assets/stagezero-brand.php'; ?>
         <!-- Footer -->
         <div class="text-center text-xs text-slate-400 mt-6">
             &copy; <?= date('Y') ?> MyAppointment. All rights reserved.

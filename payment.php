@@ -49,10 +49,9 @@ $paymentData['signature'] = generateSignature([
     <meta name="theme-color" content="#0b1730">
     <title>Redirecting to eSewa | MyAppointment</title>
     <style>body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:#f3f6fc;color:#17233d;font-family:system-ui,sans-serif;text-align:center}.redirect-card{width:min(100%,420px);padding:32px 24px;background:#fff;border:1px solid #e4eaf4;border-radius:18px;box-shadow:0 18px 55px rgba(20,42,80,.09)}.spinner{width:34px;height:34px;margin:0 auto 16px;border:3px solid #dbeafe;border-top-color:#2563eb;border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.spinner{animation:none}}</style>
-    <link rel="stylesheet" href="assets/myappointment-responsive.css">
 </head>
 <body>
-    <main class="redirect-card"><?php require __DIR__ . '/assets/stagezero-brand.php'; ?><div class="spinner" aria-hidden="true"></div><h1 style="font-size:20px;font-weight:800">Redirecting to eSewa</h1><p style="color:#64748b;font-size:14px">Please wait while we securely redirect you to the payment gateway.</p><noscript><p>Please enable JavaScript to continue with payment.</p></noscript></main>
+    <main class="redirect-card"><div class="spinner" aria-hidden="true"></div><h1 style="font-size:20px;font-weight:800">Redirecting to eSewa</h1><p style="color:#64748b;font-size:14px">Please wait while we securely redirect you to the payment gateway.</p><noscript><p>Please enable JavaScript to continue with payment.</p></noscript></main>
     <form id="esewaForm" action="https://rc-epay.esewa.com.np/api/epay/main/v2/form" method="POST">
         <input type="hidden" name="amount" value="<?= $paymentData['amount'] ?>">
         <input type="hidden" name="tax_amount" value="<?= $paymentData['tax_amount'] ?>">

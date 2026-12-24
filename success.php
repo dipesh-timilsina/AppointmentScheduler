@@ -131,7 +131,6 @@ $stmt->bind_param("issss",
     </head>
     <body>
         <div class="error-box">
-            <?php require __DIR__ . '/assets/stagezero-brand.php'; ?>
             <h2>Payment Processing Error</h2>
             <p>We encountered an issue processing your payment. Please try again.</p>
             <p>Reference: <?= htmlspecialchars($input_data['transaction_uuid'] ?? 'N/A') ?></p>

@@ -267,6 +267,8 @@ $admin_name_display = "Admin";
 <body class="min-h-screen flex">
 
     <aside class="sidebar p-6">
+        <div class="stagezero-credit"><img src="../assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
+
 
         <div class="sidebar-profile text-center mb-8">
             <div class="avatar-circle">

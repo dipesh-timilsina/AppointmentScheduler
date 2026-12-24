@@ -176,6 +176,8 @@ if ($page === 'appointments' && $view_appointment_id) {
 
     <!-- Sidebar -->
     <aside class="sidebar w-64 shrink-0 text-white p-6 shadow-xl">
+        <div class="stagezero-credit"><img src="../assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
+
 
         <div class="text-center mb-9">
             <div class="avatar-circle">

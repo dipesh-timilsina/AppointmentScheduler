@@ -219,6 +219,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <main class="login-background min-h-screen flex justify-center items-center px-5 pt-24 pb-10">
 
         <div class="login-card bg-white rounded-2xl p-7 sm:p-10 w-full max-w-md border border-gray-100">
+            <div class="stagezero-credit"><img src="../assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
+
 
             <!-- Admin Icon -->
             <div class="flex justify-center mb-5">

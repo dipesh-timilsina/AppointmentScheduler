@@ -120,6 +120,8 @@ $conn->close();
 
     <main class="page-wrap">
         <section class="signup-card">
+        <div class="stagezero-credit"><img src="../assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
+
             <div class="mb-7 text-center">
                 <div class="mx-auto mb-4 grid h-14 w-14 place-items-center rounded-2xl bg-blue-50 text-2xl text-blue-600">
                     <i class="fa-solid fa-user-plus"></i>

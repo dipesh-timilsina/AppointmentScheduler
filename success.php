@@ -131,6 +131,7 @@ $stmt->bind_param("issss",
     </head>
     <body>
         <div class="error-box">
+            <div class="stagezero-credit"><img src="assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
             <h2>Payment Processing Error</h2>
             <p>We encountered an issue processing your payment. Please try again.</p>
             <p>Reference: <?= htmlspecialchars($input_data['transaction_uuid'] ?? 'N/A') ?></p>

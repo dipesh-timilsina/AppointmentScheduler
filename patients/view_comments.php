@@ -34,6 +34,8 @@ if ($appointment_id > 0) {
 </head>
 <body class="bg-slate-50 p-4 sm:p-6">
     <div class="max-w-4xl mx-auto">
+        <div class="stagezero-credit"><img src="../assets/stagezero-logo.webp" width="480" height="320" alt="StageZero Technologies Pvt. Ltd. logo"><span class="stagezero-credit__text"><small>QA collaboration</small><strong>StageZero Technologies</strong></span></div>
+
         <h1 class="text-2xl font-bold text-gray-800 mb-6">Doctor's Comment</h1>
         <div class="bg-white rounded-lg shadow-md p-6">
             <p class="text-gray-700"><?= htmlspecialchars($comment) ?></p>
